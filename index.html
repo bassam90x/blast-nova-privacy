@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="BLAST NOVA privacy policy in English and Arabic.">
+  <title>BLAST NOVA — Privacy Policy</title>
+  <style>
+    :root {
+      --background: #03051c;
+      --panel: rgba(7, 18, 41, 0.94);
+      --panel-soft: rgba(11, 27, 57, 0.82);
+      --cyan: #27e7ff;
+      --purple: #9b6cff;
+      --gold: #ffc84a;
+      --text: #edf5ff;
+      --muted: #b9c7e2;
+      --border: rgba(39, 231, 255, 0.28);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 280px;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 8%, rgba(39, 231, 255, 0.14), transparent 28rem),
+        radial-gradient(circle at 88% 18%, rgba(155, 108, 255, 0.16), transparent 24rem),
+        linear-gradient(145deg, #020412, #07142c 56%, #09051c);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    .shell { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 72px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 40px clamp(22px, 5vw, 52px);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(7, 18, 41, 0.98), rgba(15, 11, 43, 0.92));
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.34), inset 0 1px rgba(255,255,255,0.05);
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 12% -50px;
+      height: 70px;
+      background: rgba(39, 231, 255, 0.2);
+      filter: blur(45px);
+      pointer-events: none;
+    }
+    .eyebrow { margin: 0 0 8px; color: var(--cyan); font-size: 0.83rem; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2rem, 7vw, 4rem); line-height: 1.08; letter-spacing: -0.04em; }
+    h1 span { color: var(--cyan); }
+    .subtitle { max-width: 680px; margin: 14px auto 0; color: var(--muted); font-size: 1.05rem; }
+    .meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px 20px; margin-top: 22px; color: var(--muted); font-size: 0.92rem; }
+    .meta a { color: var(--gold); }
+    .languages {
+      display: flex;
+      width: fit-content;
+      margin: 24px auto 0;
+      padding: 4px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(0,0,0,0.25);
+    }
+    .languages a {
+      min-width: 112px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+    .languages a:focus-visible, .languages a:hover { outline: 2px solid var(--cyan); outline-offset: 2px; color: white; }
+    main { display: grid; gap: 24px; margin-top: 24px; }
+    .policy {
+      padding: clamp(24px, 5vw, 48px);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      background: var(--panel);
+      box-shadow: 0 18px 48px rgba(0,0,0,0.25);
+      scroll-margin-top: 18px;
+    }
+    .policy[lang="ar"] { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif; }
+    .policy-head { padding-bottom: 20px; border-bottom: 1px solid rgba(155,108,255,0.25); }
+    .policy-head h2 { margin: 0; color: white; font-size: clamp(1.65rem, 5vw, 2.4rem); }
+    .policy-head p { margin: 6px 0 0; color: var(--muted); }
+    section { margin-top: 28px; }
+    h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; color: var(--gold); font-size: 1.14rem; }
+    h3::before { content: ""; width: 8px; height: 8px; border: 1px solid var(--cyan); transform: rotate(45deg); box-shadow: 0 0 10px rgba(39,231,255,0.55); }
+    p { margin: 0 0 13px; }
+    ul { margin: 10px 0 0; padding-inline-start: 24px; }
+    li { margin: 7px 0; }
+    a { color: var(--cyan); text-underline-offset: 3px; }
+    .notice {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border: 1px solid rgba(255,200,74,0.32);
+      border-radius: 16px;
+      color: #f8e9bd;
+      background: rgba(255,200,74,0.06);
+    }
+    footer { padding: 32px 0 0; color: var(--muted); text-align: center; font-size: 0.9rem; }
+    @media (max-width: 560px) {
+      .shell { width: min(100% - 20px, 920px); padding-top: 18px; }
+      .hero, .policy { border-radius: 20px; }
+      .languages { width: 100%; }
+      .languages a { flex: 1; min-width: 0; }
+    }
+    @media print {
+      body { color: #111; background: white; }
+      .shell { width: 100%; padding: 0; }
+      .hero, .policy { color: #111; background: white; box-shadow: none; border-color: #bbb; }
+      .languages { display: none; }
+      .policy-head h2, h3 { color: #111; }
+      p, li, .policy-head p, .meta, .subtitle, footer { color: #222; }
+      .notice { color: #222; border-color: #bbb; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <p class="eyebrow">BLAST NOVA</p>
+      <h1>Privacy <span>Policy</span></h1>
+      <p class="subtitle">A clear explanation of local gameplay data, optional advertising, device privacy controls, and player rights.</p>
+      <div class="meta">
+        <span><strong>Effective:</strong> 3 December 2026</span>
+        <span><strong>Contact:</strong> <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a></span>
+        <span><strong>Developer:</strong> Bassam Al-Shammari, Saudi Arabia</span>
+      </div>
+      <nav class="languages" aria-label="Policy language">
+        <a href="#english" hreflang="en">English</a>
+        <a href="#arabic" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+      </nav>
+    </header>
+
+    <main>
+      <article id="english" class="policy" lang="en" dir="ltr" aria-labelledby="english-title">
+        <header class="policy-head">
+          <h2 id="english-title">English</h2>
+          <p>Effective 3 December 2026</p>
+        </header>
+
+        <section>
+          <h3>1. Play without an account</h3>
+          <p>BLAST NOVA can be played immediately without registering, signing in, or creating an account. The current player-facing app has no sign-in choices, player profiles, account switching, cloud-progress selection, or global leaderboard. Game progress and preferences belong to the app storage on your device, not to an online account.</p>
+        </section>
+
+        <section>
+          <h3>2. Data stored on your device</h3>
+          <p>The app automatically saves information required to restore normal play, including:</p>
+          <ul>
+            <li>the unfinished round's board, available pieces, score, combo, current world, booster state, and remaining rewarded-ad continuations;</li>
+            <li>personal bests, completed-round records, world progression, inventory, earned items, achievements, statistics, and game settings;</li>
+            <li>language, music, sound, vibration/haptics, reduced-motion, photo-background, and other preferences; and</li>
+            <li>an optional board-background photo selected by the player.</li>
+          </ul>
+          <p>This information is stored locally using durable SQLite storage and local preference and image files. Saves are committed atomically so an active round can be restored after leaving the game, closing it, force termination, or a device restart. Starting a new round replaces the saved round; permanent progress such as unlocked worlds and personal bests is kept separately from round-only state.</p>
+          <p>Local saved rounds, world progress, inventory, and optional board photos are not uploaded to a BLAST NOVA cloud account during normal play. The developer cannot read or recover progress from your device through an account.</p>
+        </section>
+
+        <section>
+          <h3>3. Advertising and network processing</h3>
+          <p>Optional rewarded advertisements are provided by Google AdMob and Google's User Messaging Platform. To request, display, measure, secure, and improve advertisements, Google and its advertising partners may process an IP address and approximate location, device and advertising identifiers, app and ad interactions, and performance, crash, or diagnostic information. Advertising data may be linked to an identifier for advertising and measurement purposes.</p>
+          <p>The app requests non-personalized rewarded advertising. Non-personalized ads do not mean that no data is collected: limited device, network, fraud-prevention, delivery, and diagnostic information may still be processed. Consent requirements vary by region. Where enabled, Google may present a consent form and privacy choices in Settings. iOS users can also manage relevant tracking and advertising permissions in device settings. This app will not use an identifier for cross-app or cross-website tracking without applicable operating-system authorization and required consent.</p>
+          <p>Firebase application infrastructure is initialized and Firebase SDK components are present in the app. Normal local gameplay does not invoke account or cloud-save services. Firebase or Google may process limited installation, network, and diagnostic information when an SDK operation occurs. Saved rounds, world progress, inventory, and optional board photos are not sent to Firebase during normal play. Google may process advertising or infrastructure data outside your country under its applicable safeguards.</p>
+          <p>See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+        </section>
+
+        <section>
+          <h3>4. Photos, sharing, purchases, and analytics</h3>
+          <p>An optional board photo is read using the operating system photo picker and stored only in the application storage. It is not uploaded by BLAST NOVA and can be removed through the board-background controls. If you explicitly share a score, the device share sheet sends the selected text to the destination you choose.</p>
+          <p>The current application configuration does not provide real purchases or purchase restoration. No Firebase Analytics, Crashlytics, or first-party analytics product was found in the reviewed application. Advertising SDKs may process their own performance, crash, and diagnostic data as described above.</p>
+        </section>
+
+        <section>
+          <h3>5. Deleting local data and loss of progress</h3>
+          <p>You can remove the optional board photo in the app. Normal play does not create a cloud account or developer-managed online profile to delete.</p>
+          <p>Deleting or uninstalling BLAST NOVA normally removes the application sandbox, including saved rounds, scores, world progress, inventory, settings, and board photos. Reinstalling, changing devices, resetting a device, or deleting application data may therefore cause permanent loss unless an operating-system or application backup restores it. Data held independently by Google for advertising or infrastructure services remains subject to Google's retention practices and provider/device privacy controls, rather than a BLAST NOVA account.</p>
+        </section>
+
+        <section>
+          <h3>6. Privacy choices and rights</h3>
+          <p>Where available, you may use the app's advertising privacy choices, the device's privacy and advertising controls, and operating-system permissions. Depending on your location, you may have rights to access, delete, correct, restrict, object to, or receive a copy of personal data; withdraw consent; and complain to a supervisory authority. Identity verification and lawful exceptions may apply.</p>
+          <p>For local-only game data, use device controls or uninstall the app. For data processed by Google, Apple, or a selected sharing destination, use that provider's controls or contact the publisher at <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
+        </section>
+
+        <section>
+          <h3>7. Security, children, and policy updates</h3>
+          <p>The app uses operating-system sandboxing and atomic local database writes to protect local state from normal interruption and partial saves. No storage or network service can be guaranteed completely secure.</p>
+          <p>Audience, age-rating, consent, and child-directed advertising settings are subject to the applicable stores, regions, and advertising configuration. This policy may be updated when services or requirements change; the effective date identifies the current version.</p>
+        </section>
+
+        <div class="notice"><strong>Contact and publisher:</strong> Bassam Al-Shammari, Saudi Arabia — <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</div>
+      </article>
+
+      <article id="arabic" class="policy" lang="ar" dir="rtl" aria-labelledby="arabic-title">
+        <header class="policy-head">
+          <h2 id="arabic-title">سياسة الخصوصية</h2>
+          <p>تاريخ السريان: 3 ديسمبر 2026</p>
+        </header>
+
+        <section>
+          <h3>1. اللعب من دون حساب</h3>
+          <p>يمكن لعب BLAST NOVA مباشرة من دون إنشاء حساب أو تسجيل الدخول. لا تعرض النسخة الحالية للاعبين خيارات لتسجيل الدخول، أو ملفات حسابات، أو تبديل الحسابات، أو اختيار تقدم سحابي، أو لوحة ترتيب عالمية. يرتبط تقدم اللعبة وتفضيلاتها بتخزين التطبيق على جهازك، وليس بحساب عبر الإنترنت.</p>
+        </section>
+
+        <section>
+          <h3>2. البيانات المحفوظة على جهازك</h3>
+          <p>تحفظ اللعبة تلقائيًا المعلومات اللازمة لاستعادة اللعب الطبيعي، وتشمل:</p>
+          <ul>
+            <li>لوحة الجولة غير المكتملة والقطع المتاحة والنتيجة والكومبو والعالم الحالي والمعززات وفرص المتابعة من الإعلانات بالمكافأة؛</li>
+            <li>أفضل النتائج وسجل الجولات المكتملة وتقدم العوالم والمخزون والعناصر المكتسبة والإنجازات والإحصاءات وإعدادات اللعبة؛</li>
+            <li>اللغة والموسيقى والصوت والاهتزاز/اللمس والاستجابة الحركية وخلفية الصورة والتفضيلات الأخرى؛ و</li>
+            <li>صورة اختيارية لخلفية اللوحة يختارها اللاعب.</li>
+          </ul>
+          <p>تُحفظ هذه المعلومات محليًا في SQLite دائم وملفات تفضيلات وصور محلية. ويُنفذ الحفظ ذريًا لتمكين استعادة الجولة بعد مغادرة اللعبة أو إغلاقها أو إنهائها قسرًا أو إعادة تشغيل الجهاز. يؤدي بدء جولة جديدة إلى استبدال الجولة المحفوظة فقط، بينما يبقى التقدم الدائم مثل العوالم المفتوحة وأفضل النتائج منفصلًا عن حالة الجولة.</p>
+          <p>لا تُرفع الجولة المحفوظة أو تقدم العوالم أو المخزون أو صورة اللوحة الاختيارية إلى حساب سحابي تابع لـ BLAST NOVA أثناء اللعب العادي. ولا يستطيع المطور قراءة تقدم جهازك أو استعادته عبر حساب.</p>
+        </section>
+
+        <section>
+          <h3>3. الإعلانات ومعالجة الشبكة</h3>
+          <p>توفر Google AdMob ومنصة مراسلة موافقات المستخدم من Google إعلانات اختيارية بالمكافأة. لطلب الإعلانات وعرضها وقياسها وحمايتها وتحسينها، قد تعالج Google وشركاؤها عنوان IP والموقع التقريبي ومعرفات الجهاز والإعلان والتفاعل مع التطبيق والإعلانات وبيانات الأداء أو الأعطال أو التشخيص. قد ترتبط بيانات الإعلان بمعرف لأغراض الإعلان والقياس.</p>
+          <p>تطلب اللعبة إعلانات مكافأة غير مخصصة. لا يعني ذلك عدم جمع أي بيانات؛ فقد تظل بيانات محدودة عن الجهاز والشبكة ومنع الاحتيال وتوصيل الإعلان والتشخيص تُعالج. تختلف متطلبات الموافقة حسب المنطقة، وقد تعرض Google نموذج موافقة وخيارات خصوصية في الإعدادات متى توفرت. يمكن لمستخدمي iOS إدارة أذونات التتبع والإعلان من إعدادات الجهاز. ولن يستخدم التطبيق معرفًا للتتبع بين التطبيقات أو المواقع دون إذن نظام التشغيل والموافقات المطلوبة.</p>
+          <p>تُهيأ بنية Firebase، وتضم الحزمة مكونات SDK الخاصة بها. لا يستدعي اللعب المحلي العادي خدمات الحسابات أو الحفظ السحابي. وقد تعالج Firebase أو Google معلومات محدودة عن التثبيت والشبكة والتشخيص عند حدوث عملية SDK. ولا تُرسل إلى Firebase الجولة المحفوظة أو تقدم العوالم أو المخزون أو صورة اللوحة الاختيارية أثناء اللعب العادي. وقد تعالج Google بيانات الإعلان أو البنية التقنية خارج بلدك وفق الضمانات المعمول بها لديها.</p>
+          <p>راجع <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a> و<a href="https://firebase.google.com/support/privacy">معلومات خصوصية Firebase</a> و<a href="https://www.apple.com/legal/privacy/">سياسة خصوصية Apple</a>.</p>
+        </section>
+
+        <section>
+          <h3>4. الصور والمشاركة والمشتريات والتحليلات</h3>
+          <p>تُقرأ صورة اللوحة الاختيارية بمنتقي الصور في نظام التشغيل وتبقى داخل تخزين التطبيق فقط. ولا يرفعها BLAST NOVA، ويمكن حذفها من أدوات خلفية اللوحة. وعند مشاركة نتيجة صراحة، ترسل واجهة المشاركة النص المحدد إلى الجهة التي تختارها أنت.</p>
+          <p>لا توفر إعدادات التطبيق الحالية شراءً حقيقيًا أو استعادة مشتريات. ولم يُعثر في التطبيق المراجع على Firebase Analytics أو Crashlytics أو منتج تحليلات تابع للطرف الأول. قد تعالج SDK الإعلانات بيانات الأداء والأعطال والتشخيص الخاصة بها كما هو موضح أعلاه.</p>
+        </section>
+
+        <section>
+          <h3>5. حذف البيانات المحلية وفقدان التقدم</h3>
+          <p>يمكنك حذف صورة اللوحة الاختيارية داخل التطبيق. ولا ينشئ اللعب العادي حسابًا سحابيًا أو ملفًا إلكترونيًا يديره المطور لحذفه.</p>
+          <p>يؤدي حذف التطبيق أو إلغاء تثبيته عادةً إلى حذف صندوق التطبيق، بما فيه الجولات والنتائج وتقدم العوالم والمخزون والإعدادات وصور اللوحة. لذلك قد يتسبب إعادة التثبيت أو تغيير الجهاز أو إعادة ضبطه أو حذف بيانات التطبيق في فقدان التقدم نهائيًا، ما لم يستعد نظام التشغيل أو التطبيق نسخة احتياطية. وتبقى البيانات التي تحتفظ بها Google مستقلًا لأغراض الإعلانات أو البنية التقنية خاضعة لسياسات Google وأدوات خصوصية المزود أو الجهاز، لا لحساب BLAST NOVA.</p>
+        </section>
+
+        <section>
+          <h3>6. خيارات الخصوصية والحقوق</h3>
+          <p>حيث تتوافر، يمكنك استخدام خيارات خصوصية الإعلانات داخل التطبيق وأدوات الخصوصية والإعلان وأذونات نظام التشغيل. وبحسب موقعك قد تملك حقوق الوصول إلى البيانات الشخصية أو حذفها أو تصحيحها أو تقييدها أو الاعتراض عليها أو الحصول على نسخة منها، وسحب الموافقة، وتقديم شكوى للجهة الرقابية. وقد يلزم التحقق من الهوية أو تطبيق استثناءات قانونية.</p>
+          <p>استخدم أدوات الجهاز أو ألغِ تثبيت التطبيق بالنسبة لبيانات اللعبة المحلية. وبالنسبة للبيانات التي تعالجها Google أو Apple أو وجهة مشاركة تختارها، استخدم أدوات ذلك المزود أو تواصل مع الناشر عبر <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
+        </section>
+
+        <section>
+          <h3>7. الأمان والأطفال وتحديث السياسة</h3>
+          <p>يستخدم التطبيق عزل نظام التشغيل والكتابة الذرية لقاعدة البيانات لحماية الحالة المحلية من المقاطعات العادية والحفظ الجزئي. ولا يمكن ضمان الأمان المطلق لأي تخزين أو خدمة شبكة.</p>
+          <p>يخضع الجمهور المقصود وتصنيف العمر والموافقة وإعدادات الإعلانات الموجهة للأطفال للمتاجر والمناطق وضبط الإعلانات المعمول بها. قد تُحدّث هذه السياسة عند تغير الخدمات أو المتطلبات، ويحدد تاريخ السريان النسخة الحالية.</p>
+        </section>
+
+        <div class="notice"><strong>التواصل والناشر:</strong> بسام الشمري، المملكة العربية السعودية — <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</div>
+      </article>
+    </main>
+
+    <footer>© 2026 BLAST NOVA. All rights reserved. — جميع الحقوق محفوظة.</footer>
+  </div>
+</body>
+</html>
