@@ -129,7 +129,7 @@
       <h1>Privacy <span>Policy</span></h1>
       <p class="subtitle">A clear explanation of local gameplay data, optional advertising, device privacy controls, and player rights.</p>
       <div class="meta">
-        <span><strong>Effective:</strong> 3 December 2026</span>
+        <span><strong>Effective:</strong> 6 December 2026</span>
         <span><strong>Contact:</strong> <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a></span>
         <span><strong>Developer:</strong> Bassam Al-Shammari, Saudi Arabia</span>
       </div>
@@ -143,7 +143,7 @@
       <article id="english" class="policy" lang="en" dir="ltr" aria-labelledby="english-title">
         <header class="policy-head">
           <h2 id="english-title">English</h2>
-          <p>Effective 3 December 2026</p>
+          <p>Effective 6 December 2026</p>
         </header>
 
         <section>
@@ -166,9 +166,23 @@
 
         <section>
           <h3>3. Advertising and network processing</h3>
-          <p>Optional rewarded advertisements are provided by Google AdMob and Google's User Messaging Platform. To request, display, measure, secure, and improve advertisements, Google and its advertising partners may process an IP address and approximate location, device and advertising identifiers, app and ad interactions, and performance, crash, or diagnostic information. Advertising data may be linked to an identifier for advertising and measurement purposes.</p>
-          <p>The app requests non-personalized rewarded advertising. Non-personalized ads do not mean that no data is collected: limited device, network, fraud-prevention, delivery, and diagnostic information may still be processed. Consent requirements vary by region. Where enabled, Google may present a consent form and privacy choices in Settings. iOS users can also manage relevant tracking and advertising permissions in device settings. This app will not use an identifier for cross-app or cross-website tracking without applicable operating-system authorization and required consent.</p>
-          <p>Firebase application infrastructure is initialized and Firebase SDK components are present in the app. Normal local gameplay does not invoke account or cloud-save services. Firebase or Google may process limited installation, network, and diagnostic information when an SDK operation occurs. Saved rounds, world progress, inventory, and optional board photos are not sent to Firebase during normal play. Google may process advertising or infrastructure data outside your country under its applicable safeguards.</p>
+          <p>Optional rewarded advertisements are provided by Google AdMob and Google's User Messaging Platform (UMP). Before requesting an ad, the app updates the user's consent information, shows any consent message that UMP requires, and checks whether ads may be requested. The app does not request an ad when UMP indicates that ads cannot be requested. Where applicable, including under GDPR in the EEA and UK, UMP presents the published consent message and the available consent, do-not-consent, and manage options.</p>
+          <p>The app may request personalized or non-personalized rewarded ads, depending on the applicable consent choices and iOS App Tracking Transparency (ATT) authorization. The app selects personalized requests only when UMP permits ads, does not report that a privacy-options entry is required, and ATT is authorized. UMP's consent and other applicable legal-basis signals are passed to Google; the app does not independently inspect every consent purpose. When privacy settings or ATT require more limited treatment—or ATT is denied, restricted, or unresolved—the app requests non-personalized ads. Non-personalized ads may still use limited information, including device identifiers, for delivery, frequency capping, fraud prevention, aggregated reporting, and diagnostics; they do not mean that no data is processed.</p>
+          <p>For the production version reviewed, Google Mobile Ads and UMP may collect the following seven categories. The purposes below follow the installed SDK privacy declarations and the actual consent and request logic; the server-side AdMob privacy configuration determines how Google applies consent to eligible advertising partners:</p>
+          <ul>
+            <li><strong>Coarse location:</strong> third-party advertising, the developer's advertising or marketing, analytics, and app functionality. This may include approximate location inferred from an IP address or collected through the device's approximate-location service when available. It is linked to the user but not declared as used for tracking.</li>
+            <li><strong>Device ID:</strong> third-party advertising, the developer's advertising or marketing, and analytics. It is linked to the user and declared as used for tracking.</li>
+            <li><strong>Advertising data:</strong> third-party advertising, the developer's advertising or marketing, and analytics. It is linked to the user but not declared as used for tracking.</li>
+            <li><strong>Product interaction:</strong> third-party advertising, the developer's advertising or marketing, analytics, and app functionality. It is linked to the user but not declared as used for tracking.</li>
+            <li><strong>Crash data:</strong> analytics. It is not linked to the user and is not declared as used for tracking.</li>
+            <li><strong>Performance data:</strong> third-party advertising, the developer's advertising or marketing, analytics, and app functionality. It is not linked to the user and is not declared as used for tracking.</li>
+            <li><strong>Other diagnostic data:</strong> third-party advertising, the developer's advertising or marketing, and analytics. It is not linked to the user and is not declared as used for tracking.</li>
+          </ul>
+          <p>When UMP requires a privacy-options entry point, the game shows <strong>Ad Privacy Options</strong> in Settings. The user can open that form to review, change, or withdraw the available advertising-consent choices. After a choice is changed, loaded ads are invalidated and consent is refreshed before a new ad is loaded. iOS users can also manage ATT and advertising settings in device Settings. ATT denial, restriction, or an unresolved status prevents the app from treating the user as authorized for cross-app or cross-website tracking.</p>
+          <p>Google Mobile Ads may process the user's IP address for ad delivery, security, fraud prevention, measurement, and approximate-location derivation, subject to consent, applicable privacy settings, and operating-system permissions. The IP address is not retained by BLAST NOVA; it can be processed or retained by Google under Google's own policies.</p>
+          <p>Firebase application infrastructure is initialized, and Firebase SDK components are included. Normal local gameplay does not call account, cloud-save, or leaderboard services. Firebase may create a Firebase installation ID (FID) and process limited installation, network, and diagnostic information when an included SDK operation occurs. In the installed Firebase privacy manifests, this FID-related information is covered by <strong>Other Diagnostic Data</strong> for analytics, is not linked to the user's identity, and is not declared as used for tracking. It is not classified as a Device ID in the Firebase installation manifest; the separate Device ID disclosure above is driven by Google Mobile Ads. The FID identifies an app installation rather than an account and may be used internally by the included Firebase services. Saved rounds, world progress, inventory, and optional board photos are not uploaded to Firebase during normal play.</p>
+          <p>Firebase retention varies by service and type of data. The official Firebase documentation states that after a Firebase installation ID is deleted, data tied to that ID is removed from the live and backup systems of the Firebase services that use it <strong>within 180 days</strong>. This is the deletion period for FID-linked data after an installation deletion request; it is not a universal 180-day retention period for all Firebase, AdMob, UMP, or Google data. See <a href="https://firebase.google.com/docs/projects/manage-installations#delete">Firebase installation deletion and retention documentation</a>.</p>
+          <p>Google, including AdMob, UMP, Firebase, and eligible advertising partners, may process data in countries outside your own, including where their infrastructure is located, subject to Google's applicable safeguards and transfer mechanisms. AdMob processing, consent signals, and partner availability can also be affected by the server-side privacy and message settings configured by the publisher. Those settings are reviewed separately from the app's source and privacy manifests.</p>
           <p>See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
         </section>
 
@@ -180,20 +194,23 @@
 
         <section>
           <h3>5. Deleting local data and loss of progress</h3>
-          <p>You can remove the optional board photo in the app. Normal play does not create a cloud account or developer-managed online profile to delete.</p>
-          <p>Deleting or uninstalling BLAST NOVA normally removes the application sandbox, including saved rounds, scores, world progress, inventory, settings, and board photos. Reinstalling, changing devices, resetting a device, or deleting application data may therefore cause permanent loss unless an operating-system or application backup restores it. Data held independently by Google for advertising or infrastructure services remains subject to Google's retention practices and provider/device privacy controls, rather than a BLAST NOVA account.</p>
+          <p>You can remove the optional board photo in the app. Normal play does not create a cloud account or developer-managed online profile to delete. Local data remains on the device until you delete it, delete the app's application data, or uninstall the app, subject to operating-system backups.</p>
+          <p>Deleting or uninstalling BLAST NOVA normally removes the application sandbox, including saved rounds, scores, world progress, inventory, settings, and board photos. Reinstalling, changing devices, resetting a device, or deleting application data may therefore cause permanent loss unless an operating-system or application backup restores it. Data held independently by Google for advertising or infrastructure services is not held in a BLAST NOVA account and remains subject to Google's retention practices, provider controls, and the time required to process deletion.</p>
+          <p>To request help with rights relating to data controlled by BLAST NOVA, contact the publisher using the email address below. For data controlled by Google, Apple, or a sharing destination you selected, use that provider's privacy controls or contact that provider. The publisher may request information needed to verify and handle a request, subject to applicable legal exceptions.</p>
         </section>
 
         <section>
           <h3>6. Privacy choices and rights</h3>
-          <p>Where available, you may use the app's advertising privacy choices, the device's privacy and advertising controls, and operating-system permissions. Depending on your location, you may have rights to access, delete, correct, restrict, object to, or receive a copy of personal data; withdraw consent; and complain to a supervisory authority. Identity verification and lawful exceptions may apply.</p>
-          <p>For local-only game data, use device controls or uninstall the app. For data processed by Google, Apple, or a selected sharing destination, use that provider's controls or contact the publisher at <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
+          <p>When UMP requires it, open Settings and select <strong>Ad Privacy Options</strong> to review, change, or withdraw the available advertising consent choices. You can also manage ATT, advertising, and other permissions in iOS Settings. If an ad privacy entry point is not required for the user's current region or consent state, the app does not display it.</p>
+          <p>Depending on your location and the identity of the data controller, you may have rights to access, delete, correct, restrict, object to, or receive a copy of personal data; withdraw consent; and complain with a supervisory authority. Withdrawal does not affect processing that was lawful before withdrawal, and some data may be retained when required for security, fraud prevention, compliance, or other lawful reasons.</p>
+          <p>For local-only game data, use the in-app controls, device controls, or uninstall the app. For data processed by Google, Apple, or a selected sharing destination, use the applicable provider's controls. Requests or questions can be sent to <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
         </section>
 
         <section>
           <h3>7. Security, children, and policy updates</h3>
           <p>The app uses operating-system sandboxing and atomic local database writes to protect local state from normal interruption and partial saves. No storage or network service can be guaranteed completely secure.</p>
-          <p>Audience, age-rating, consent, and child-directed advertising settings are subject to the applicable stores, regions, and advertising configuration. This policy may be updated when services or requirements change; the effective date identifies the current version.</p>
+          <p>The app does not request a name, email address, date of birth, or account to play, and it does not knowingly create a child profile. The applicable app audience, age rating, and any age-restricted advertising treatment depend on the store and AdMob configuration and applicable law. Parents or guardians should contact the publisher if they believe a child provided information requiring review or removal.</p>
+          <p>This policy may be updated when the app, Google services, privacy settings, or legal requirements change. The effective date identifies the version currently published. The public support email is <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
         </section>
 
         <div class="notice"><strong>Contact and publisher:</strong> Bassam Al-Shammari, Saudi Arabia — <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</div>
@@ -202,7 +219,7 @@
       <article id="arabic" class="policy" lang="ar" dir="rtl" aria-labelledby="arabic-title">
         <header class="policy-head">
           <h2 id="arabic-title">سياسة الخصوصية</h2>
-          <p>تاريخ السريان: 3 ديسمبر 2026</p>
+          <p>تاريخ السريان: 6 ديسمبر 2026</p>
         </header>
 
         <section>
@@ -225,9 +242,23 @@
 
         <section>
           <h3>3. الإعلانات ومعالجة الشبكة</h3>
-          <p>توفر Google AdMob ومنصة مراسلة موافقات المستخدم من Google إعلانات اختيارية بالمكافأة. لطلب الإعلانات وعرضها وقياسها وحمايتها وتحسينها، قد تعالج Google وشركاؤها عنوان IP والموقع التقريبي ومعرفات الجهاز والإعلان والتفاعل مع التطبيق والإعلانات وبيانات الأداء أو الأعطال أو التشخيص. قد ترتبط بيانات الإعلان بمعرف لأغراض الإعلان والقياس.</p>
-          <p>تطلب اللعبة إعلانات مكافأة غير مخصصة. لا يعني ذلك عدم جمع أي بيانات؛ فقد تظل بيانات محدودة عن الجهاز والشبكة ومنع الاحتيال وتوصيل الإعلان والتشخيص تُعالج. تختلف متطلبات الموافقة حسب المنطقة، وقد تعرض Google نموذج موافقة وخيارات خصوصية في الإعدادات متى توفرت. يمكن لمستخدمي iOS إدارة أذونات التتبع والإعلان من إعدادات الجهاز. ولن يستخدم التطبيق معرفًا للتتبع بين التطبيقات أو المواقع دون إذن نظام التشغيل والموافقات المطلوبة.</p>
-          <p>تُهيأ بنية Firebase، وتضم الحزمة مكونات SDK الخاصة بها. لا يستدعي اللعب المحلي العادي خدمات الحسابات أو الحفظ السحابي. وقد تعالج Firebase أو Google معلومات محدودة عن التثبيت والشبكة والتشخيص عند حدوث عملية SDK. ولا تُرسل إلى Firebase الجولة المحفوظة أو تقدم العوالم أو المخزون أو صورة اللوحة الاختيارية أثناء اللعب العادي. وقد تعالج Google بيانات الإعلان أو البنية التقنية خارج بلدك وفق الضمانات المعمول بها لديها.</p>
+          <p>توفر Google AdMob ومنصة Google User Messaging Platform (UMP) إعلانات اختيارية بالمكافأة. قبل طلب أي إعلان، تحدّث اللعبة معلومات موافقة المستخدم، وتعرض رسالة الموافقة التي تطلبها UMP، وتتحقق من السماح بطلب الإعلانات. ولا يرسل التطبيق طلب إعلان عندما تشير UMP إلى أن طلب الإعلانات غير مسموح. وعندما ينطبق ذلك، بما في ذلك ضمن إطار اللائحة العامة لحماية البيانات (GDPR) في المنطقة الاقتصادية الأوروبية والمملكة المتحدة، تعرض UMP رسالة الموافقة المنشورة والخيارات المتاحة للموافقة أو عدم الموافقة أو إدارة الاختيارات.</p>
+          <p>قد تطلب اللعبة إعلانات مكافأة مخصصة أو غير مخصصة بحسب اختيارات الموافقة المطبقة وإذن Apple App Tracking Transparency (ATT) على iOS. يختار التطبيق الطلب المخصص فقط عندما تسمح UMP بالإعلان، ولا تشير إلى ضرورة إتاحة نقطة دخول لخيارات الخصوصية، ويمنح المستخدم إذن ATT. تمرر UMP إشارات الموافقة والأساس القانوني المطبق إلى Google، ولا يفحص التطبيق كل غرض من أغراض الموافقة بصورة مستقلة. وعندما تتطلب إعدادات الخصوصية أو ATT معالجة محدودة، أو يكون إذن ATT مرفوضًا أو مقيدًا أو غير محسوم، يطلب التطبيق إعلانات غير مخصصة. قد تستخدم الإعلانات غير المخصصة معلومات محدودة، بما في ذلك معرفات الجهاز، للتوصيل والحد من تكرار الإعلان ومنع الاحتيال والتقارير المجمعة والتشخيص؛ ولا يعني ذلك عدم معالجة أي بيانات.</p>
+          <p>في نسخة الإنتاج المراجعة، قد تجمع Google Mobile Ads وUMP الفئات السبع التالية. تتبع الأغراض الواردة أدناه إعلانات SDK المثبتة ومنطق الموافقة وطلب الإعلان الفعلي؛ وتحدد إعدادات خصوصية AdMob على الخادم كيفية تطبيق Google للموافقة على شركاء الإعلان المؤهلين:</p>
+          <ul>
+            <li><strong>الموقع التقريبي:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات، ووظيفة التطبيق. وقد يشمل الموقع التقريبي المستنتج من عنوان IP أو الذي تحصل عليه خدمة الموقع التقريبي في الجهاز عند توفرها. وهو مرتبط بالمستخدم، لكن لا يُصرّح بأنه مستخدم للتتبع.</li>
+            <li><strong>معرّف الجهاز:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات. وهو مرتبط بالمستخدم ومصرح بأنه مستخدم للتتبع.</li>
+            <li><strong>بيانات الإعلان:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات. وهي مرتبطة بالمستخدم، لكن لا يُصرح بأنها مستخدمة للتتبع.</li>
+            <li><strong>تفاعل المنتج:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات، ووظيفة التطبيق. وهو مرتبط بالمستخدم، لكن لا يُصرح بأنه مستخدم للتتبع.</li>
+            <li><strong>بيانات الأعطال:</strong> للتحليلات. وهي غير مرتبطة بالمستخدم وغير مصرح بأنها مستخدمة للتتبع.</li>
+            <li><strong>بيانات الأداء:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات، ووظيفة التطبيق. وهي غير مرتبطة بالمستخدم وغير مصرح بأنها مستخدمة للتتبع.</li>
+            <li><strong>بيانات تشخيصية أخرى:</strong> للإعلان من أطراف ثالثة، وإعلانات/تسويق المطور، والتحليلات. وهي غير مرتبطة بالمستخدم وغير مصرح بأنها مستخدمة للتتبع.</li>
+          </ul>
+          <p>عندما تطلب UMP إظهار نقطة دخول لخيارات الخصوصية، تعرض اللعبة عنصر <strong>خيارات خصوصية الإعلانات</strong> في الإعدادات. ويمكن للمستخدم فتح النموذج لمراجعة اختيارات موافقة الإعلانات المتاحة أو تغييرها أو سحبها. وبعد تغيير الاختيار، تُبطل الإعلانات المحملة وتُحدّث حالة الموافقة قبل تحميل إعلان جديد. ويمكن لمستخدمي iOS إدارة ATT وأذونات الإعلان من إعدادات الجهاز. يمنع رفض ATT أو تقييده أو عدم حسمه التطبيق من معاملة المستخدم كمصرح له بالتتبع بين التطبيقات أو المواقع.</p>
+          <p>قد تعالج Google Mobile Ads عنوان IP الخاص بالمستخدم لتوصيل الإعلانات، والأمان، ومنع الاحتيال، والقياس، واستنتاج الموقع التقريبي، وذلك وفق الموافقة وإعدادات الخصوصية والأذونات المطبقة في نظام التشغيل. لا تحتفظ BLAST NOVA بعنوان IP، بينما قد تعالجه Google أو تحتفظ به وفق سياساتها.</p>
+          <p>تُهيأ بنية Firebase، وتضم الحزمة مكونات Firebase SDK. لا يستدعي اللعب المحلي العادي خدمات الحساب أو الحفظ السحابي أو لوحة المتصدرين. قد تنشئ Firebase معرّف تثبيت (FID) وتعالج معلومات محدودة عن التثبيت والشبكة والتشخيص عند إجراء عملية من SDK مضمنة. في ملفات الخصوصية المثبتة لـFirebase، تندرج المعلومات المرتبطة بالـFID ضمن <strong>بيانات تشخيصية أخرى</strong> لأغراض التحليلات، وهي غير مرتبطة بهوية المستخدم وغير مصرح بأنها مستخدمة للتتبع. ولا يصنف ملف خصوصية Firebase هذا الـFID على أنه Device ID؛ أما إفصاح Device ID المنفصل أعلاه فناتج عن Google Mobile Ads. يميز الـFID تثبيت التطبيق، وليس حسابًا، وقد تستخدمه خدمات Firebase المضمّنة داخليًا. لا تُرفع الجولة المحفوظة أو تقدم العوالم أو المخزون أو صورة اللوحة الاختيارية إلى Firebase أثناء اللعب العادي.</p>
+          <p>تختلف مدة الاحتفاظ لدى Firebase بحسب الخدمة ونوع البيانات. تنص الوثائق الرسمية لـFirebase على أنه بعد حذف معرّف تثبيت، تُزال البيانات المرتبطة به من الأنظمة الحية والاحتياطية لخدمات Firebase التي تستخدمه <strong>خلال 180 يومًا</strong>. هذه مدة حذف خاصة بالبيانات المرتبطة بمعرّف تثبيت بعد طلب حذف تثبيت، وليست مدة احتفاظ موحدة مقدارها 180 يومًا لجميع بيانات Firebase أو AdMob أو UMP أو Google. راجع <a href="https://firebase.google.com/docs/projects/manage-installations#delete">وثائق حذف Firebase للمعرّف والاحتفاظ به</a>.</p>
+          <p>قد تعالج Google، بما في ذلك AdMob وUMP وFirebase وشركاء الإعلان المؤهلون، البيانات في دول خارج بلدك، بما في ذلك الدول التي توجد فيها بنيتها التحتية، وفق ضوابط Google وآليات النقل المطبقة لديها. وقد تتأثر معالجة AdMob وإشارات الموافقة وتوافر الشركاء بإعدادات الخصوصية والرسائل الموجودة لدى الناشر على الخادم، وتخضع هذه الإعدادات لمراجعة مستقلة عن كود التطبيق وملفات الخصوصية.</p>
           <p>راجع <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a> و<a href="https://firebase.google.com/support/privacy">معلومات خصوصية Firebase</a> و<a href="https://www.apple.com/legal/privacy/">سياسة خصوصية Apple</a>.</p>
         </section>
 
@@ -239,20 +270,23 @@
 
         <section>
           <h3>5. حذف البيانات المحلية وفقدان التقدم</h3>
-          <p>يمكنك حذف صورة اللوحة الاختيارية داخل التطبيق. ولا ينشئ اللعب العادي حسابًا سحابيًا أو ملفًا إلكترونيًا يديره المطور لحذفه.</p>
-          <p>يؤدي حذف التطبيق أو إلغاء تثبيته عادةً إلى حذف صندوق التطبيق، بما فيه الجولات والنتائج وتقدم العوالم والمخزون والإعدادات وصور اللوحة. لذلك قد يتسبب إعادة التثبيت أو تغيير الجهاز أو إعادة ضبطه أو حذف بيانات التطبيق في فقدان التقدم نهائيًا، ما لم يستعد نظام التشغيل أو التطبيق نسخة احتياطية. وتبقى البيانات التي تحتفظ بها Google مستقلًا لأغراض الإعلانات أو البنية التقنية خاضعة لسياسات Google وأدوات خصوصية المزود أو الجهاز، لا لحساب BLAST NOVA.</p>
+          <p>يمكنك حذف صورة اللوحة الاختيارية داخل التطبيق. ولا ينشئ اللعب العادي حسابًا سحابيًا أو ملفًا إلكترونيًا يديره المطور لحذفه. تبقى البيانات المحلية على الجهاز حتى تحذفها أنت، أو تحذف بيانات التطبيق، أو تلغي تثبيت التطبيق، مع خضوعها للنسخ الاحتياطية في نظام التشغيل.</p>
+          <p>يؤدي حذف التطبيق أو إلغاء تثبيته عادةً إلى حذف صندوق التطبيق، بما فيه الجولات والنتائج وتقدم العوالم والمخزون والإعدادات وصور اللوحة. لذلك قد يتسبب إعادة التثبيت أو تغيير الجهاز أو إعادة ضبطه أو حذف بيانات التطبيق في فقدان التقدم نهائيًا، ما لم يستعد نظام التشغيل أو التطبيق نسخة احتياطية. البيانات التي تحتفظ بها Google مستقلًا لأغراض الإعلانات أو البنية التقنية ليست محفوظة في حساب BLAST NOVA، وتبقى خاضعة لسياسات الاحتفاظ لدى Google وأدوات المزود والوقت اللازم لمعالجة الحذف.</p>
+          <p>لطلب المساعدة بشأن الحقوق المتعلقة بالبيانات التي يتحكم فيها BLAST NOVA، تواصل مع الناشر عبر البريد أدناه. وبالنسبة للبيانات التي تتحكم فيها Google أو Apple أو جهة مشاركة اخترتها، استخدم أدوات الخصوصية لدى ذلك المزود أو تواصل معه. وقد يطلب الناشر معلومات لازمة للتحقق من الطلب ومعالجته، مع مراعاة الاستثناءات القانونية المطبقة.</p>
         </section>
 
         <section>
           <h3>6. خيارات الخصوصية والحقوق</h3>
-          <p>حيث تتوافر، يمكنك استخدام خيارات خصوصية الإعلانات داخل التطبيق وأدوات الخصوصية والإعلان وأذونات نظام التشغيل. وبحسب موقعك قد تملك حقوق الوصول إلى البيانات الشخصية أو حذفها أو تصحيحها أو تقييدها أو الاعتراض عليها أو الحصول على نسخة منها، وسحب الموافقة، وتقديم شكوى للجهة الرقابية. وقد يلزم التحقق من الهوية أو تطبيق استثناءات قانونية.</p>
-          <p>استخدم أدوات الجهاز أو ألغِ تثبيت التطبيق بالنسبة لبيانات اللعبة المحلية. وبالنسبة للبيانات التي تعالجها Google أو Apple أو وجهة مشاركة تختارها، استخدم أدوات ذلك المزود أو تواصل مع الناشر عبر <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
+          <p>عندما تطلب UMP إتاحة خيارات الخصوصية، افتح الإعدادات واختر <strong>خيارات خصوصية الإعلانات</strong> لمراجعة اختيارات الموافقة الإعلانية المتاحة أو تغييرها أو سحبها. ويمكنك أيضًا إدارة ATT والإعلانات والأذونات الأخرى في إعدادات iOS. إذا لم تكن نقطة دخول الخصوصية مطلوبة لمنطقة المستخدم الحالية أو حالة موافقته، لا يعرض التطبيق ذلك العنصر.</p>
+          <p>بحسب موقعك وهوية المتحكم بالبيانات، قد تملك حقوق الوصول إلى البيانات أو حذفها أو تصحيحها أو تقييدها أو الاعتراض عليها أو الحصول على نسخة منها، وسحب الموافقة، وتقديم شكوى إلى جهة رقابية. ولا يؤثر السحب في معالجة كانت مشروعة قبل السحب، وقد تحتفظ بعض البيانات عند الحاجة للأمان أو منع الاحتيال أو الامتثال أو لأسباب قانونية أخرى.</p>
+          <p>استخدم أدوات التطبيق أو أدوات الجهاز أو ألغِ تثبيت التطبيق بالنسبة لبيانات اللعبة المحلية. وبالنسبة للبيانات التي تعالجها Google أو Apple أو جهة مشاركة اخترتها، استخدم أدوات الخصوصية لدى المزود. ويمكن إرسال الطلبات أو الأسئلة إلى <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
         </section>
 
         <section>
           <h3>7. الأمان والأطفال وتحديث السياسة</h3>
           <p>يستخدم التطبيق عزل نظام التشغيل والكتابة الذرية لقاعدة البيانات لحماية الحالة المحلية من المقاطعات العادية والحفظ الجزئي. ولا يمكن ضمان الأمان المطلق لأي تخزين أو خدمة شبكة.</p>
-          <p>يخضع الجمهور المقصود وتصنيف العمر والموافقة وإعدادات الإعلانات الموجهة للأطفال للمتاجر والمناطق وضبط الإعلانات المعمول بها. قد تُحدّث هذه السياسة عند تغير الخدمات أو المتطلبات، ويحدد تاريخ السريان النسخة الحالية.</p>
+          <p>لا يطلب التطبيق اسمًا أو بريدًا إلكترونيًا أو تاريخ ميلاد أو حسابًا للعب، ولا ينشئ عن قصد ملفًا لطفل. ويعتمد جمهور التطبيق وتصنيف العمر وأي معالجة إعلانية مقيدة بالعمر على إعداد المتجر وإعداد AdMob والقانون المطبق. ينبغي لولي الأمر التواصل مع الناشر إذا كان يعتقد أن طفلًا قدم معلومات تتطلب المراجعة أو الحذف.</p>
+          <p>قد تُحدّث هذه السياسة عند تغير التطبيق أو خدمات Google أو إعدادات الخصوصية أو المتطلبات القانونية. يحدد تاريخ السريان النسخة المنشورة حاليًا، وبريد الدعم العام هو <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</p>
         </section>
 
         <div class="notice"><strong>التواصل والناشر:</strong> بسام الشمري، المملكة العربية السعودية — <a href="mailto:blastnova.support@gmail.com">blastnova.support@gmail.com</a>.</div>
